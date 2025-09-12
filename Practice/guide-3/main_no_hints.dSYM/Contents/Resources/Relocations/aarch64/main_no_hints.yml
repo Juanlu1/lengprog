@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/juanluis/Desktop/Projects/leng-prog/Practice/guide-3/main_no_hints'
+relocations:     []
+...
