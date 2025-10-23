@@ -3,9 +3,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-10---
-11--
-14-----
 
 static void bad1(void) {
     char buf[8];
@@ -19,7 +16,7 @@ static void bad1(void) {
 static void sol1(void) {
     char buf[17];
     const char *s = "AAAAAAAAAAAAAAAA";
-    strncpy(buf, s);
+    strncpy(buf, s, sizeof(buf));
     puts(buf);
 }
 
