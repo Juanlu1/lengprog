@@ -29,7 +29,7 @@ mother(rebecah, jacob).         female(rebecah).
 2. Un *medio hermano* es una persona que es hija del mismo padre pero de distinta madre, o de la 
 misma madre pero diferente padre. Escriba un predicado **halfsibling(X, Y)** que sea verdadero si **X** e **Y** son medio hermanos. Aplíque este predicado a Isaac. 
 
-3. Escriba una regla para encontrar todas las hijas una persona dada. Aplíquela a Haran. 
+3. Escriba una regla para encontrar todas las hijas de una persona dada. Aplíquela a Haran. 
 
 4. Compare los siguientes conjuntos de reglas:
 
